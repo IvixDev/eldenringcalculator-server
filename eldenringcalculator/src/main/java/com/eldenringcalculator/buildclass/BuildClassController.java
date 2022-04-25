@@ -13,7 +13,7 @@ import com.eldenringcalculator.config.mapper.BeanMapper;
 
 @RequestMapping(value = "/buildclass")
 @RestController
-@CrossOrigin(origins = "http://localhost:4200")
+@CrossOrigin(origins = "http://localhost:4200/")
 public class BuildClassController {
 
 	@Autowired
